@@ -11,10 +11,10 @@ Der Einstiegspunkt des Projektes ist die `index.json` mit folgenden Aufbau:
 ]
 ```
 
-Dabei handelt es sich Liste von Json-Objekten. Diese Objekte repräsentieren jeweils einen Studiengang mit folgenden Elementen:
-* `name` Name des Studienganges
-* `id` Id des Studienganges
-* `files` zugehörige Dateien
+Dabei handelt es sich um eine Liste von Json-Objekten die jeweils einen Studiengang mit folgenden Elementen als Json-Objekt repräsentieren:
+* `name`: Name des Studienganges
+* `id`: eindeutige Id des Studienganges
+* `files`: verknüpfte Dateien
 
 In der Regel gibt es **3** Dateien zu jedem Studiengang, wobei diese Liste beliebig erweitert werden kann. Jede Datei hat folgenden Aufbau:
 
@@ -45,7 +45,7 @@ In der Regel gibt es **3** Dateien zu jedem Studiengang, wobei diese Liste belie
 ]
 ```
 Die Einträge der Liste bestehen aus Json-Objekten mit diesen Elementen
-* `title` `string`
-* `entries` `list`
+* `title`: Abschnittsbezeichnung z.B. `1. Semester`
+* `entries` Auflistung der Veranstaltungen
 
 `entries` enthält Json-Objekten mit den oben aufgeführten `string` Elementen. `modul-name` und `modul-id` sind dabei optional.
