@@ -2,4 +2,5 @@ Willkommen im Wiki des **Unilinks (Data)** Projektes. Auf den nachfolgenden Seit
 
 ### Inhaltsverzeichnis
 * [Versionierung](https://github.com/unilinks/data/wiki/Versionierung)
+* [Dateien](https://github.com/unilinks/data/wiki/Dateien)
 
