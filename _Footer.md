@@ -1,0 +1,1 @@
+Die Daten können gemäß der Lizensierung von jedem benutzt werden.
